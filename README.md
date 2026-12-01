@@ -48,11 +48,24 @@ This approach is intended to develop the ability not only to apply established c
 |:---|:---|:---:|
 | Part I | Mathematical foundations and core implementations | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](YOUR_LINK) |
 
-The study follows a continuous computational workflow in which successive notebooks build upon shared datasets, mathematical concepts, experimental configurations, and computational artifacts.
+The notebooks follow a sequential computational workflow, with successive implementations building upon shared datasets, mathematical foundations, experimental configurations, and computational artifacts.
 
-Notebooks are published progressively as the corresponding implementations are developed.
+Notebooks are published progressively as the study develops.
 
----
+### Execution Instructions
+
+1. Open the notebook using the **Open in Colab** button.
+2. Navigate to **Runtime → Change runtime type**.
+3. Select **T4 GPU** under Hardware accelerator, if available, for GPU-dependent experiments.
+4. Execute the environment configuration and dependency installation cells.
+5. Mount Google Drive as instructed within the notebook to preserve datasets and computational artifacts.
+6. Execute the notebook sequentially to maintain computational consistency and experimental continuity.
+
+### Computational Environment
+
+The implementations are designed for Google Colab using Python and the scientific computing ecosystem. GPU resources are recommended for deep learning and graph-based computational experiments, while CPU execution is sufficient for many statistical learning and numerical computing tasks.
+
+Software compatibility, dependency requirements, and runtime configurations are documented within the notebooks.
 
 ## Computational Frameworks
 
