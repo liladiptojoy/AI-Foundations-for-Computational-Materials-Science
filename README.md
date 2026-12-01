@@ -3,45 +3,37 @@ AI Foundations for Computational Materials Science
 </h1>
 
 <h3 align="center">
-Mathematical Foundations · Algorithmic Implementation · Scientific Machine Learning
+Mathematical and Algorithmic Foundations of Data-Driven Computational Methods
 </h3>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/Google_Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white" />
-  <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" />
+  <img src="https://img.shields.io/badge/XGBoost-006600?style=flat-square" />
+  <img src="https://img.shields.io/badge/LightGBM-228B22?style=flat-square" />
+  <img src="https://img.shields.io/badge/SHAP-8247E5?style=flat-square" />
+  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" />
+  <img src="https://img.shields.io/badge/PyTorch_Geometric-3C2179?style=flat-square" />
+  <img src="https://img.shields.io/badge/DGL-00599C?style=flat-square" />
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" />
-  <img src="https://img.shields.io/badge/XGBoost-006600?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/LightGBM-228B22?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/SHAP-8247E5?style=for-the-badge" />
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" />
-  <img src="https://img.shields.io/badge/PyTorch_Geometric-3C2179?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/DGL-00599C?style=for-the-badge" />
-</p>
-
-<p align="center">
-  <b>Machine Learning · Deep Learning · Explainable AI · Graph Representation Learning</b>
+  <i>Statistical Learning · Differentiable Programming · Graph Representation Learning · Scientific Computing</i>
 </p>
 
 ---
 
 ## Overview
 
-This repository documents an independent, project-based study of general-purpose machine learning and deep learning frameworks, undertaken to develop the mathematical, algorithmic, and computational foundations necessary for research in computational materials science.
+This repository documents an independent, project-based computational study of machine learning, deep learning, model interpretability, and graph representation learning as methodological foundations for computational materials science.
 
-As a Materials Science and Engineering graduate from the University of Rajshahi with a background in experimental materials research, I am extending my scientific computing experience toward data-driven computational methods.
+My background in experimental materials science, including materials synthesis and characterization, motivates my transition toward computational approaches to understanding structure–property relationships and materials behavior.
 
-Building upon prior knowledge of scientific Python and fundamental machine learning concepts, this study integrates seven principal computational frameworks within a shared, programmatically generated experimental environment.
+Building upon prior experience in scientific computing and fundamental knowledge of machine learning frameworks, I pursue a systematic study of their mathematical formulations, algorithmic mechanisms, numerical properties, and computational implementations.
 
-The emphasis is on understanding the mathematical formulations, algorithmic principles, numerical behavior, and implementation details underlying computational methods rather than relying exclusively on high-level library interfaces.
+The guiding principle is to understand the methods underlying scientific software before relying on specialized domain-specific abstractions. This study therefore emphasizes independent implementation, numerical verification, comparative experimentation, and computational efficiency within a unified project.
 
-The long-term objective is to develop the computational expertise necessary to investigate, adapt, and develop scientific methods for materials modeling, property prediction, and data-driven materials discovery.
+The broader objective is to establish the methodological foundation required for research in scientific machine learning, computational method development, and data-driven materials discovery.
 
 ---
 
@@ -51,216 +43,202 @@ The long-term objective is to develop the computational expertise necessary to i
 |:---|:---|:---:|
 | Part I | Mathematical foundations and core implementations | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](YOUR_LINK) |
 
-The notebooks constitute a continuous computational study, with successive implementations building upon a shared dataset, experimental configuration, and computational artifacts.
+The notebooks are organized as a continuous computational study, progressing from mathematical and algorithmic foundations toward integrated modeling, custom implementations, and computational engineering.
 
-Notebooks are published progressively as the study develops.
+Implementations are documented and published progressively.
 
 ---
 
 ## Computational Frameworks
 
-### Core Machine Learning and Deep Learning Frameworks
+Seven general-purpose machine learning frameworks are studied within a shared computational environment, enabling complementary approaches to be examined through mathematical formulation, implementation, and experimental evaluation.
 
-The study integrates seven general-purpose AI libraries to investigate complementary computational approaches within a unified project.
-
-| Framework | Computational Focus |
+| Framework | Methodological Focus |
 |:---|:---|
-| **Scikit-learn** | Statistical learning, preprocessing, predictive modeling, model selection, and estimator development |
-| **XGBoost** | Gradient boosting, objective optimization, ensemble learning, and custom training interfaces |
-| **LightGBM** | Histogram-based learning, gradient boosting, memory-efficient computation, and model optimization |
-| **SHAP** | Shapley-based feature attribution, model interpretability, interaction analysis, and explanation reliability |
-| **PyTorch** | Differentiable programming, neural architectures, automatic differentiation, and numerical optimization |
-| **PyTorch Geometric** | Geometric deep learning, message passing, graph representation learning, and graph neural architectures |
-| **DGL** | Graph computation, heterogeneous graph learning, message-passing operations, and graph sampling |
+| **Scikit-learn** | Statistical learning, estimator design, feature transformations, model selection, and generalization |
+| **XGBoost** | Gradient-based ensemble methods, objective formulation, second-order optimization, and boosting algorithms |
+| **LightGBM** | Histogram-based learning, tree optimization, efficient data representation, and ensemble modeling |
+| **SHAP** | Shapley value formulations, feature attribution, interaction effects, and explanation reliability |
+| **PyTorch** | Differentiable programming, automatic differentiation, tensor computation, neural architectures, and optimization |
+| **PyTorch Geometric** | Geometric deep learning, graph representations, message passing, and relational learning |
+| **DGL** | Graph computation, message-passing operators, heterogeneous graphs, and scalable graph learning |
 
 ### Scientific Computing Foundation
 
-This study builds upon prior experience with the scientific Python ecosystem.
+The study builds upon an established foundation in numerical computing, scientific data processing, and visualization.
 
-| Library | Area of Application |
-|:---|:---|
-| NumPy | Numerical computing and linear algebra |
-| Pandas | Scientific data processing and analysis |
-| SciPy | Numerical methods, statistics, and scientific computation |
-| Matplotlib | Scientific visualization |
-| Seaborn | Statistical visualization |
-| Plotly | Interactive scientific visualization |
+**NumPy · Pandas · SciPy · Matplotlib · Seaborn · Plotly**
 
-NumPy, Pandas, SciPy, and Matplotlib provide principal supporting functionality within the current computational study.
+NumPy, Pandas, SciPy, and Matplotlib provide the principal supporting scientific computing functionality within the present project.
 
 ---
 
 ## Dataset and Experimental Design
 
-A programmatically generated synthetic industrial dataset serves as the common experimental foundation of this project.
+A programmatically generated synthetic industrial system provides a controlled environment for investigating the computational methods studied throughout the project.
 
-The simulated system represents 120 interconnected industrial machines operating over 180 days, with hourly observations and associated daily textual and image representations.
+The system represents 120 interconnected machines observed hourly over 180 simulated days. Its construction incorporates nonlinear operating relationships, temporal dependencies, measurement variability, heterogeneous conditions, and predefined relational structures.
 
-The dataset incorporates heterogeneous operating conditions, temporal dependencies, nonlinear relationships, measurement variability, and predefined graph connectivity.
+Associated textual and image representations are generated using consistent machine-day identifiers, enabling the investigation of multiple learning paradigms within a common experimental setting.
 
-Its purpose is to establish a controlled computational environment in which different learning algorithms, neural architectures, and graph-based methods can be implemented, investigated, and evaluated.
-
-### Dataset Representation
-
-| Data Modality | Representation |
+| Representation | Experimental Purpose |
 |:---|:---|
-| Tabular | Numerical and categorical operating measurements |
-| Temporal | Sequential observations and time-dependent behavior |
-| Textual | Synthetic maintenance and inspection reports |
-| Image | Synthetically generated visual patterns |
-| Graph | Machine connectivity and relational dependencies |
-| Multimodal | Associated representations across different data modalities |
+| Tabular | Statistical learning and predictive modeling |
+| Temporal | Sequential modeling and forecasting |
+| Textual | Language representation and classification |
+| Image | Visual representation learning |
+| Graph | Relational modeling and message passing |
+| Multimodal | Integration of complementary data representations |
 
-### Experimental Methodology
+Controlled missingness, noise, outliers, and data inconsistencies provide additional settings for investigating preprocessing strategies, model robustness, and generalization.
 
-- Programmatic dataset generation and data provenance
-- Data integrity assessment and controlled corruption
-- Missing values, measurement noise, outliers, and inconsistencies
-- Feature engineering and representation learning
-- Training, validation, and test partitioning
-- Regression, classification, ranking, and forecasting
-- Supervised, unsupervised, and self-supervised learning
-- Node-level, edge-level, and graph-level prediction
-- Comparative model evaluation and interpretation
-- Computational performance and numerical verification
+The common dataset establishes continuity across the computational study while reducing unnecessary variation arising from unrelated datasets and experimental configurations.
 
-The synthetic dataset is designed for methodological experimentation and computational training. It does not represent experimentally measured materials properties or physically validated industrial observations.
+This is a synthetic methodological test environment, not an experimentally validated industrial or materials science dataset.
 
 ---
 
 ## Mathematical and Computational Scope
 
-The project extends beyond conventional library usage to selected mathematical implementations, custom computational components, and systematic numerical experimentation.
+The study examines the relationship between mathematical formulation, algorithmic implementation, and computational behavior.
 
-| Domain | Scope of Study |
+| Domain | Scope |
 |:---|:---|
-| **Applied Mathematics** | Linear algebra, probability, statistics, differentiation, and optimization |
-| **Numerical Computing** | Matrix operations, numerical stability, sparse computation, and gradient verification |
-| **Statistical Learning** | Regression, classification, clustering, dimensionality reduction, and uncertainty estimation |
-| **Ensemble Learning** | Bagging, gradient boosting, stacking, and custom objective functions |
-| **Deep Learning** | Neural architectures, automatic differentiation, optimization, attention mechanisms, and generative modeling |
-| **Graph Learning** | Graph construction, message passing, graph convolution, graph attention, and heterogeneous representations |
-| **Explainable AI** | Shapley values, feature attribution, interaction effects, and explanation consistency |
-| **Computational Method Implementation** | Custom estimators, transformers, loss functions, optimizers, neural modules, and graph operators |
-| **Computational Performance** | Memory management, computational profiling, numerical efficiency, and benchmarking |
-| **Experimental Evaluation** | Model validation, statistical comparison, generalization, and reproducibility |
+| **Applied Mathematics** | Linear algebra, probability, statistical inference, differential calculus, and optimization |
+| **Numerical Methods** | Matrix decompositions, numerical stability, sparse representations, gradient and Hessian verification |
+| **Statistical Learning** | Regression, classification, clustering, dimensionality reduction, kernel methods, and uncertainty estimation |
+| **Ensemble Methods** | Bagging, gradient boosting, objective functions, and model aggregation |
+| **Differentiable Computing** | Tensor operations, automatic differentiation, computational graphs, and gradient-based optimization |
+| **Neural Architectures** | Convolutional, recurrent, attention-based, generative, and self-supervised models |
+| **Graph Representation Learning** | Graph construction, message passing, graph convolution, attention, sampling, and heterogeneous representations |
+| **Model Interpretability** | Shapley value computation, feature interactions, attribution stability, and explanation consistency |
+| **Computational Engineering** | Custom estimators, neural modules, objective functions, optimization methods, and graph operators |
+| **Performance Analysis** | Memory representation, computational profiling, runtime assessment, and algorithmic efficiency |
 
-The methodological emphasis is on understanding how mathematical assumptions, algorithmic choices, and implementation decisions influence computational behavior and predictive performance.
+### Implementation and Numerical Verification
+
+Selected computational methods are investigated beyond their high-level interfaces through:
+
+- Independent implementation of statistical learning algorithms and estimators.
+- Derivation and finite-difference verification of gradients and Hessians.
+- Custom objective functions for gradient boosting methods.
+- Explicit computation of Shapley values and comparison with established implementations.
+- Custom differentiable operators, neural modules, and optimization methods.
+- Implementation of graph aggregation and message-passing mechanisms.
+- Comparison of numerical outputs, gradients, memory consumption, and computational performance.
+
+The emphasis is on understanding the conditions under which computational methods remain mathematically consistent, numerically reliable, and computationally efficient.
 
 ---
 
-## Verification and Reproducibility
+## Reproducibility and Computational Integrity
 
-The computational workflow emphasizes reproducibility, numerical correctness, and transparent experimental documentation.
+The experimental workflow is structured around reproducible computation and transparent methodological assessment.
 
-- Controlled random seeds and documented software environments
-- Consistent dataset generation and integrity verification
-- Data provenance and preservation of computational artifacts
-- Prevention of information leakage during model development
-- Mathematical and numerical verification of selected implementations
-- Comparison between custom implementations and established library methods
-- Systematic assessment of predictive performance and computational behavior
-- Transparent documentation of assumptions and limitations
+| Principle | Computational Practice |
+|:---|:---|
+| Data provenance | Programmatic generation, dataset manifests, and integrity checks |
+| Experimental consistency | Controlled random seeds and persistent configurations |
+| Generalization | Structured training, validation, and test partitions |
+| Numerical correctness | Analytical and numerical equivalence tests |
+| Comparative evaluation | Consistent evaluation protocols and baseline comparisons |
+| Computational assessment | Runtime, memory, and numerical behavior |
+| Experimental continuity | Preservation of datasets, configurations, and model artifacts |
 
-### Execution Environment
+The notebooks are designed for sequential execution in Google Colab. Subsequent implementations depend on datasets and computational artifacts established in earlier notebooks.
 
-The notebooks are designed for Google Colab using Python and compatible scientific computing environments.
+Persistent project state is maintained within a shared `AI_Master` directory. Software compatibility and runtime requirements are documented within the notebook setup.
 
-The computational study follows a sequential execution structure. Subsequent notebooks reuse datasets, model artifacts, and experimental configurations generated in preceding notebooks.
-
-Persistent project files are maintained within a shared `AI_Master` directory in Google Drive.
-
-Certain graph-learning and distributed computing experiments require compatible software dependencies and appropriate runtime resources.
+Selected graph-learning and distributed computing experiments are conditional on compatible dependencies and available computational resources.
 
 ---
 
 ## Research Direction
 
-The computational foundations developed through this study are intended to support subsequent research in computational materials science and materials informatics.
+The present study constitutes a methodological foundation for subsequent work in computational materials science.
 
-Future investigations will extend these general-purpose computational methods toward atomistic representations, crystal structures, materials databases, scientific simulation datasets, and structure–property relationships.
+Rather than treating specialized materials informatics software as a substitute for fundamental computational understanding, future investigations will build upon the mathematical, algorithmic, and programming capabilities developed through this project.
 
-### Atomistic Modeling, Crystallography, and Materials Data
+### Atomistic Modeling and Materials Data Infrastructure
 
-| Framework | Intended Area of Study |
+| Framework | Intended Research Scope |
 |:---|:---|
-| ASE | Atomistic modeling and computational simulation workflows |
-| pymatgen | Crystal structure representation and materials analysis |
-| mp-api | Materials database access and scientific data retrieval |
-| jarvis-tools | Computational materials data processing and analysis |
-| crystal-toolkit | Crystal structure visualization and interactive analysis |
-| emmet-core | Materials data models and structured scientific representations |
+| ASE | Atomistic representations and simulation workflows |
+| pymatgen | Crystallographic analysis and materials structure representation |
+| mp-api | Access to computational materials databases |
+| jarvis-tools | Materials data analysis and computational representations |
+| crystal-toolkit | Crystal structure visualization and analysis |
+| emmet-core | Materials data schemas and structured scientific information |
 
-### Materials Featurization and Machine Learning
+### Materials Representation and Predictive Modeling
 
-| Framework | Intended Area of Study |
+| Framework | Intended Research Scope |
 |:---|:---|
-| matminer | Materials descriptors, featurization, and informatics |
+| matminer | Materials descriptors and feature representation |
 | mastml | Materials machine learning workflows |
-| automatminer | Automated materials featurization and predictive modeling |
-| maml | Machine learning methods for materials modeling |
+| automatminer | Automated materials featurization and model selection |
+| maml | Machine learning methodologies for materials modeling |
 
 ### Materials Machine Learning Benchmarking
 
-| Framework | Intended Area of Study |
+| Framework | Intended Research Scope |
 |:---|:---|
 | matbench | Standardized materials property prediction benchmarks |
-| jarvis-leaderboard | Comparative evaluation of computational materials methods |
+| jarvis-leaderboard | Comparative evaluation of materials modeling methods |
 
-These materials-specific frameworks represent subsequent areas of study and are not part of the current implementation.
+These frameworks represent subsequent research directions and are not dependencies of the present computational study.
 
 ### Long-Term Research Interests
 
-- Computational Materials Science
-- Materials Informatics
+- Computational Materials Science and Materials Informatics
 - Scientific Machine Learning
-- Atomistic Representation Learning
-- Crystal Graph Neural Networks
-- Structure–Property Relationships
-- Density Functional Theory and Molecular Dynamics Data Integration
+- Atomistic and Crystal Graph Representation Learning
+- Data-Driven Structure–Property Relationships
+- Integration of Density Functional Theory and Molecular Dynamics Data
 - High-Performance Scientific Computing
 - Computational Method and Scientific Software Development
 - Autonomous Materials Discovery
 
-The broader research objective is to investigate the integration of scientific machine learning, numerical methods, and high-performance computing for computational materials modeling and data-driven materials discovery.
+My long-term research interest lies in developing computational approaches that integrate atomistic representations, scientific machine learning, numerical algorithms, and high-performance computing for materials modeling and discovery.
 
 ---
 
-## Complementary Computational Study
+## Complementary Study in High-Performance Computing
 
-Alongside this project, I am developing proficiency in parallel programming, algorithmic implementation, memory management, and high-performance computing through an independent study of CUDA C++.
+The development of computationally effective scientific methods requires attention not only to predictive capability but also to numerical algorithms, memory representation, parallel computation, and implementation efficiency.
 
-**Related Repository:**  
+In parallel with this study, I am developing computational proficiency in CUDA C++, parallel algorithms, memory architecture, and high-performance computing.
+
+**Related Repository:**
+
 [CUDA C++ for High-Performance Computing](https://github.com/liladiptojoy/CUDA-CPP-for-HPC)
 
-These complementary studies form part of a broader effort to establish the computational foundations required for scientific method development in materials science.
+Together, these studies address complementary aspects of computational method development: mathematical modeling, algorithmic implementation, and computational performance.
 
 ---
 
-## References and Technical Documentation
+## Technical References
 
-The study is supported by established computational methods and official framework documentation.
+- [Scikit-learn Documentation](https://scikit-learn.org/stable/)
+- [XGBoost Documentation](https://xgboost.readthedocs.io/)
+- [LightGBM Documentation](https://lightgbm.readthedocs.io/)
+- [SHAP Documentation](https://shap.readthedocs.io/)
+- [PyTorch Documentation](https://pytorch.org/docs/stable/)
+- [PyTorch Geometric Documentation](https://pytorch-geometric.readthedocs.io/)
+- [DGL Documentation](https://docs.dgl.ai/)
 
-- [Scikit-learn](https://scikit-learn.org/stable/)
-- [XGBoost](https://xgboost.readthedocs.io/)
-- [LightGBM](https://lightgbm.readthedocs.io/)
-- [SHAP](https://shap.readthedocs.io/)
-- [PyTorch](https://pytorch.org/docs/stable/)
-- [PyTorch Geometric](https://pytorch-geometric.readthedocs.io/)
-- [Deep Graph Library](https://docs.dgl.ai/)
-- [NumPy](https://numpy.org/doc/)
-- [Pandas](https://pandas.pydata.org/docs/)
-- [SciPy](https://docs.scipy.org/doc/scipy/)
-- [Matplotlib](https://matplotlib.org/stable/)
+---
 
-This repository represents an ongoing independent computational study rather than a completed materials discovery system or a validated scientific software package.
+## Academic Scope
 
-Constructive academic and technical feedback is welcome.
+This repository is an ongoing independent computational study intended to develop methodological understanding, implementation capability, and preparation for research in computational materials science.
+
+It does not claim novel algorithm development, experimentally validated materials predictions, or a completed scientific software framework.
 
 ---
 
 <p align="center">
   <i>
-  From mathematical and algorithmic foundations to computational method development in materials science.
+    Mathematical Understanding · Algorithmic Reasoning · Computational Implementation · Scientific Discovery
   </i>
 </p>
