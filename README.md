@@ -46,7 +46,7 @@ This approach is intended to develop the ability not only to apply established c
 
 | Notebook | Computational Focus | Google Colab |
 |:---|:---|:---:|
-| Part I | Mathematical foundations and core implementations | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](YOUR_LINK) |
+| Part I | Mathematical foundations and core implementations | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/liladiptojoy/AI-Foundations-for-Computational-Materials-Science/blob/main/AI_Learning_01.ipynb) |
 
 The notebooks follow a sequential computational workflow, with successive implementations building upon shared datasets, mathematical foundations, experimental configurations, and computational artifacts.
 
